@@ -1,0 +1,3 @@
+gcc auth.c
+prayag prayag
+raj raj
